@@ -16,6 +16,7 @@ export default function App() {
 
 );
 }
+
 function Header ({ pagina, setPagina}){
   return(
     <View style={styles.header}>
