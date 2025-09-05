@@ -16,7 +16,7 @@ export default function App() {
 
 );
 }
-
+//FAIZ O L
 function Header ({ pagina, setPagina}){
   return(
     <View style={styles.header}>
